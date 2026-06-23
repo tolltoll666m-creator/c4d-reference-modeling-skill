@@ -1,0 +1,4 @@
+interface:
+  display_name: "C4D Reference Modeling"
+  short_description: "Make Cinema 4D scenes match reference images."
+  default_prompt: "Use $c4d-reference-modeling to create a Cinema 4D scene that closely matches my reference image."
